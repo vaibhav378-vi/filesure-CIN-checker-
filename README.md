@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FileSure – CIN/LLPIN Checker
 
 A web-based CIN (Corporate Identification Number) and LLPIN (Limited Liability Partnership Identification Number) format validation tool that helps users validate multiple Indian company and LLP identification numbers in one place.
@@ -143,3 +144,6 @@ LinkedIn: https://www.linkedin.com/in/vaibhav-bansal-40384a362/
 ---
 
 **FileSure – Simplifying CIN and LLPIN Format Validation.**
+=======
+# filesure-CIN-checker-
+>>>>>>> 5859d0d260fb5d3f1501867aaa3d8ce47f9f177e
