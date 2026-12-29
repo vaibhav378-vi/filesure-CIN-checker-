@@ -1,0 +1,8 @@
+﻿{
+    "private":  true,
+    "name":  "filesure-cin-checker",
+    "version":  "1.0.0",
+    "scripts":  {
+                    "build":  "npm --prefix client install \u0026\u0026 npm --prefix client run build"
+                }
+}
